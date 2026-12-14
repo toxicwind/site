@@ -1,0 +1,148 @@
+{
+  "label": "llm-forward-fluxling-lineage-2026-11-08",
+  "generated": "2026-11-08",
+  "subject": "Which Pens LLM-forward tool replaces which — fluxling family, lapidary, forge-borrow, emergent",
+  "variants": [
+    {
+      "name": "fluxling",
+      "bytes": 2562,
+      "lines": 74
+    },
+    {
+      "name": "fluxling-transform",
+      "bytes": 2207,
+      "lines": 63
+    },
+    {
+      "name": "fluxling-rig",
+      "bytes": 1789,
+      "lines": 58
+    },
+    {
+      "name": "lapidary",
+      "bytes": 39372,
+      "lines": 928
+    },
+    {
+      "name": "forge-borrow",
+      "bytes": 42510,
+      "lines": 822
+    },
+    {
+      "name": "emergent-paper-borrow",
+      "bytes": 9630,
+      "lines": 287
+    }
+  ],
+  "pairs": [
+    {
+      "a": "fluxling",
+      "b": "fluxling-transform",
+      "tokenJaccard": 0.133,
+      "astJaccard": 0.247,
+      "semanticRatio": 0.26
+    },
+    {
+      "a": "fluxling",
+      "b": "fluxling-rig",
+      "tokenJaccard": 0.182,
+      "astJaccard": 0.122,
+      "semanticRatio": 0.359
+    },
+    {
+      "a": "fluxling",
+      "b": "lapidary",
+      "tokenJaccard": 0.01,
+      "astJaccard": 0.042,
+      "semanticRatio": 0.029
+    },
+    {
+      "a": "fluxling",
+      "b": "forge-borrow",
+      "tokenJaccard": 0.009,
+      "astJaccard": 0.034,
+      "semanticRatio": 0.029
+    },
+    {
+      "a": "fluxling",
+      "b": "emergent-paper-borrow",
+      "tokenJaccard": 0.032,
+      "astJaccard": 0.062,
+      "semanticRatio": 0.084
+    },
+    {
+      "a": "fluxling-transform",
+      "b": "fluxling-rig",
+      "tokenJaccard": 0.128,
+      "astJaccard": 0.119,
+      "semanticRatio": 0.259
+    },
+    {
+      "a": "fluxling-transform",
+      "b": "lapidary",
+      "tokenJaccard": 0.009,
+      "astJaccard": 0.038,
+      "semanticRatio": 0.021
+    },
+    {
+      "a": "fluxling-transform",
+      "b": "forge-borrow",
+      "tokenJaccard": 0.008,
+      "astJaccard": 0.023,
+      "semanticRatio": 0.019
+    },
+    {
+      "a": "fluxling-transform",
+      "b": "emergent-paper-borrow",
+      "tokenJaccard": 0.026,
+      "astJaccard": 0.052,
+      "semanticRatio": 0.068
+    },
+    {
+      "a": "fluxling-rig",
+      "b": "lapidary",
+      "tokenJaccard": 0.01,
+      "astJaccard": 0.018,
+      "semanticRatio": 0.028
+    },
+    {
+      "a": "fluxling-rig",
+      "b": "forge-borrow",
+      "tokenJaccard": 0.011,
+      "astJaccard": 0.011,
+      "semanticRatio": 0.029
+    },
+    {
+      "a": "fluxling-rig",
+      "b": "emergent-paper-borrow",
+      "tokenJaccard": 0.026,
+      "astJaccard": 0.024,
+      "semanticRatio": 0.075
+    },
+    {
+      "a": "lapidary",
+      "b": "forge-borrow",
+      "tokenJaccard": 0.013,
+      "astJaccard": 0.078,
+      "semanticRatio": 0.112
+    },
+    {
+      "a": "lapidary",
+      "b": "emergent-paper-borrow",
+      "tokenJaccard": 0.017,
+      "astJaccard": 0.086,
+      "semanticRatio": 0.059
+    },
+    {
+      "a": "forge-borrow",
+      "b": "emergent-paper-borrow",
+      "tokenJaccard": 0.014,
+      "astJaccard": 0.075,
+      "semanticRatio": 0.056
+    }
+  ],
+  "verdict": {
+    "replacement": "lapidary (declarative transform+verify) REPLACES fluxling as the Pens transform tool; forge-borrow/code-patterns owns borrow; emergent paper-borrow folds INTO code-patterns; fluxling-transform is the engine lapidary/forge embed, not a user CLI",
+    "evidence": "semanticRatio fluxling↔lapidary=0.029 vs fluxling↔fluxling-rig=0.359: the fluxling family is self-similar but near-orthogonal to lapidary's declarative engine; bespoke fluxling.ts diff-loop duplicates what lapidary's --fluxling-verify + undo journal already do properly"
+  }
+}
